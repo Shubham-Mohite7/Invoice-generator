@@ -7,3 +7,15 @@
 .grid > *:nth-child(odd):not([class*="full"]) {
   border-right: 1px solid var(--border);
 }
+
+/* Mobile Responsive Form */
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .grid > *:nth-child(odd):not([class*="full"]) {
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+  }
+}

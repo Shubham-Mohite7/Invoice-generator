@@ -332,3 +332,112 @@
   text-align: center;
   opacity: 0.7;
 }
+
+/* ── Mobile Responsive Invoice Preview ── */
+@media (max-width: 768px) {
+  .paper {
+    padding: 20px 16px;
+    font-size: 10px;
+    min-height: auto;
+  }
+
+  .header {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .sellerBlock {
+    width: 100%;
+  }
+
+  .titleBlock {
+    width: 100%;
+    text-align: center;
+  }
+
+  .metaGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .metaCell:first-child {
+    border-right: none;
+    border-bottom: 1px solid #0186AF;
+  }
+
+  .itemsTable {
+    font-size: 9px;
+  }
+
+  .itemsTable th {
+    padding: 6px 4px;
+    font-size: 7px;
+  }
+
+  .itemsTable td {
+    padding: 5px 4px;
+    font-size: 9px;
+  }
+
+  .bottomSection {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .totalsBox {
+    width: 100%;
+    order: 2;
+  }
+
+  .bottomLeft {
+    order: 1;
+  }
+
+  .footer {
+    flex-direction: column;
+    gap: 16px;
+    align-items: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .paper {
+    padding: 16px 12px;
+    font-size: 9px;
+  }
+
+  .companyName {
+    font-size: 16px;
+  }
+
+  .invoiceTitle {
+    font-size: 18px;
+  }
+
+  .itemsTable {
+    font-size: 8px;
+  }
+
+  .itemsTable th {
+    padding: 4px 2px;
+    font-size: 6px;
+    letter-spacing: 1px;
+  }
+
+  .itemsTable td {
+    padding: 4px 2px;
+    font-size: 8px;
+  }
+
+  .thNum, .thC, .thR {
+    width: auto;
+  }
+
+  .bankRow {
+    font-size: 8px;
+  }
+
+  .totRow {
+    font-size: 10px;
+    padding: 4px 8px;
+  }
+}
