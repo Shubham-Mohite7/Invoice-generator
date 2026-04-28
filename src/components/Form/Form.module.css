@@ -1,0 +1,9 @@
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+/* Odd children get a right border */
+.grid > *:nth-child(odd):not([class*="full"]) {
+  border-right: 1px solid var(--border);
+}

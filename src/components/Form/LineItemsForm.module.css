@@ -1,0 +1,126 @@
+.tableWrapper { overflow-x: auto; }
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 11.5px;
+  min-width: 560px;
+}
+
+.table thead tr {
+  background: var(--bg-white);
+  border-bottom: 1.5px solid var(--border-dark);
+}
+
+.table th {
+  padding: 7px 8px;
+  font-size: 7.5px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  text-align: left;
+  white-space: nowrap;
+}
+
+.table td {
+  padding: 5px 7px;
+  border-bottom: 1px solid var(--border);
+  vertical-align: middle;
+}
+
+.table tbody tr:hover td { background: var(--bg-hover); }
+
+/* Column widths */
+.colNum  { width: 36px; text-align: center; }
+.colDesc { width: auto; min-width: 140px; }
+.colHsn  { width: 80px; }
+.colAmt  { width: 100px; }
+.colDisc { width: 60px; }
+.colGst  { width: 70px; }
+.colDel  { width: 32px; }
+
+.idx { color: var(--ink-faint); font-size: 10px; text-align: center; }
+.right { text-align: right; }
+
+.totalCell {
+  text-align: right;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+/* Cell inputs */
+.cellInput {
+  width: 100%;
+  background: transparent;
+  border: none;
+  outline: none;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: var(--ink);
+  padding: 1px 0;
+}
+.cellInput::placeholder { color: #ccc; }
+.cellInput[type=number] { -moz-appearance: textfield; text-align: right; }
+.cellInput[type=number]::-webkit-outer-spin-button,
+.cellInput[type=number]::-webkit-inner-spin-button { -webkit-appearance: none; }
+
+.cellSelect {
+  width: 100%;
+  background: transparent;
+  border: none;
+  outline: none;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.delBtn {
+  background: none;
+  border: none;
+  font-size: 16px;
+  line-height: 1;
+  color: var(--ink-ghost);
+  cursor: pointer;
+  padding: 0 2px;
+  font-family: var(--font-mono);
+  transition: color .1s;
+}
+.delBtn:hover:not(:disabled) { color: var(--danger); }
+.delBtn:disabled { opacity: .3; cursor: not-allowed; }
+
+/* Totals */
+.totals {
+  padding: 12px 16px 14px;
+  border-top: 2px solid var(--border-dark);
+  display: flex;
+  justify-content: flex-end;
+}
+
+.totalsGrid {
+  width: 280px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.totalRow {
+  display: flex;
+  justify-content: space-between;
+  padding: 4px 0;
+  font-size: 12px;
+  color: var(--ink-light);
+  border-bottom: 1px solid transparent;
+}
+
+.mutedRow { color: var(--ink-faint); font-size: 11px; }
+
+.grandRow {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink);
+  border-top: 1.5px solid var(--border-dark) !important;
+  margin-top: 6px;
+  padding-top: 8px;
+}
