@@ -18,6 +18,8 @@ npm run dev
 http://localhost:5173
 ```
 
+Run `npm test` with Node.js 18 or later to check GST, discounts and currency rounding.
+
 ---
 
 ## Project Structure
@@ -47,6 +49,7 @@ gst-invoice-app/
 │   │   └── invoiceStore.js           # Zustand global state
 │   ├── utils/
 │   │   ├── invoiceHelpers.js         # Format, validate, number-to-words
+│   │   ├── invoiceTotals.mjs         # Line and invoice totals, currency formatting
 │   │   └── pdfGenerator.js           # jsPDF + html2canvas PDF engine
 │   ├── styles/
 │   │   └── global.css                # CSS variables + base reset
@@ -77,11 +80,11 @@ gst-invoice-app/
 | IGST mode toggle              | Add `gstMode` to store, update preview   |
 | Save drafts to localStorage   | Middleware in `invoiceStore.js`          |
 | Backend API save              | New `src/services/invoiceService.js`     |
-| Multi-currency support        | Extend `invoiceHelpers.js` formatCurrency|
+| Multi-currency support        | Extend `formatCurrency` in `invoiceTotals.mjs` |
 | Authentication                | Add `src/pages/` + React Router          |
 | Invoice history               | New Zustand slice + `src/pages/History`  |
 | Dark mode                     | Swap CSS vars in `global.css`            |
-| Unit tests                    | Test `invoiceHelpers.js` with Vitest     |
+| Unit tests                    | Add `.test.mjs` files under `test/`       |
 
 ---
 

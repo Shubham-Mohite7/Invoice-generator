@@ -5,13 +5,7 @@
  * Easy to unit-test independently.
  */
 
-// ── Currency Formatter ──────────────────────────────────────────────────────
-export function formatCurrency(amount, symbol = '₹') {
-  if (isNaN(amount)) return `${symbol}0.00`
-  return symbol + Math.abs(amount)
-    .toFixed(2)
-    .replace(/\B(?=(\d{3})+(?!\d))/g, ',')
-}
+export { computeInvoiceTotals, formatCurrency } from './invoiceTotals.mjs'
 
 // ── Number to Indian Words ──────────────────────────────────────────────────
 const ONES = [
